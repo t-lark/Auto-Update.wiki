@@ -1,6 +1,6 @@
 landing page
 
-workflow concept
+[Workflow Concept](https://github.com/t-lark/Auto-Update/wiki/Workflow-Concepts)
 
 how to use
 
