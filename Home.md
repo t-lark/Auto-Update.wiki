@@ -1,5 +1,15 @@
 Welcome to the Auto-Update wiki!  This wiki will contain the documentation for this project.
 
+## Acknowledgments
+
+These concepts are old, and were common years ago before the days of Jamf Nation, when there was only a mailing list.  So, to give credit to the inspiration and ideas, this is based off the following things:
+
+* Elliot Jordan's Auto Update Magic Project
+* Python Objective C code was influenced by code in the Munki Project
+* All those people that were on the "Casper Mailing List," years ago that used positional parameters, static code and policy chains to accomplish tasks.  There are too many to name, and it was so long ago I can't recall all the people involved. 
+
+Thanks to all the people who have contributed their ideas to the community, all of you helped inspire this.
+
 ## Before we begin
 
 I think a few important things need to be clarified before anyone dives into this.  I want to be clear what this project is, and what it is not.  
