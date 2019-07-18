@@ -6,7 +6,7 @@
 
 [Implementation ](https://github.com/t-lark/Auto-Update/wiki/Implementation)
 
-AutoPKG
+[AutoPKG](https://github.com/t-lark/Auto-Update/wiki/AutoPKG)
 
 Caveats
 
