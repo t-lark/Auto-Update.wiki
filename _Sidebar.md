@@ -4,7 +4,7 @@
 
 [Workflow Concept](https://github.com/t-lark/Auto-Update/wiki/Workflow-Concepts)
 
-how to use
+[Implementation ](https://github.com/t-lark/Auto-Update/wiki/Implementation)
 
 AutoPKG
 
