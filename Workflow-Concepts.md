@@ -12,5 +12,38 @@ Each policy will run the either the `silent_update.py` or the `app_quitter.py` s
 
 In each script, in the document code, there should be descriptions of what to put to make it work.  This wiki will also outline that part as well.
 
+The higher level concept of this workflow is that you will have one policy that AutoPKG (optional, but I recommend it) feed into, that is simply scoped to all devices and is only triggered as a manual trigger event.  Here is a summary of each policy from the diagram above:
 
-Still WIP ran out of time will update later
+# **Main Policy**
+* scoped to all computers
+* execution frequency ongoing 
+* event is a manual trigger
+* recon enabled
+
+# **Silent Patch Policy**
+* scoped to a smart group of application name and version
+* runs at check in
+* executes the `silent_update.py` script
+* no recon 
+* calls the main policy
+* execution frequency ongoing
+
+# **Prompting Workflow**
+* scoped to a smart group of application name and version
+* runs at check in
+* executes the `app_quitter.py` script
+* no recon 
+* calls the main policy
+* execution frequency once a week (you can adjust this to prompt more often if you want)
+
+# **Self Service Install**
+* Scoped to all computers
+* runs `app_quitter.py` just in case user has the app open when they execute a policy
+* execution frequency ongoing
+* no recon
+
+# **Self Service Update**
+* scoped to smart group based on application title and version
+* runs `app_quitter.py` just in case user has the app open when they execute a policy
+* execution frequency ongoing
+* no recon
