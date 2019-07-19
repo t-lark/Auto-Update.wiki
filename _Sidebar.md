@@ -8,5 +8,5 @@
 
 [AutoPKG](https://github.com/t-lark/Auto-Update/wiki/AutoPKG)
 
-Caveats
+[Caveats](https://github.com/t-lark/Auto-Update/wiki/Caveats)
 
