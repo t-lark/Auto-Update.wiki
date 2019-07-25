@@ -19,6 +19,7 @@ The higher level concept of this workflow is that you will have one policy that 
 * execution frequency ongoing 
 * event is a manual trigger
 * recon enabled
+* AutoPKG feeds this policy through automation of the JSS Importer
 
 # **Silent Patch Policy**
 * scoped to a smart group of application name and version
@@ -27,6 +28,7 @@ The higher level concept of this workflow is that you will have one policy that 
 * no recon 
 * calls the main policy
 * execution frequency ongoing
+* manually build this policy once (static)
 
 # **Prompting Workflow**
 * scoped to a smart group of application name and version
@@ -35,15 +37,18 @@ The higher level concept of this workflow is that you will have one policy that 
 * no recon 
 * calls the main policy
 * execution frequency once a week (you can adjust this to prompt more often if you want)
+* manually build this policy once (static)
 
 # **Self Service Install**
 * Scoped to all computers
 * runs `app_quitter.py` just in case user has the app open when they execute a policy
 * execution frequency ongoing
 * no recon
+* manually build this policy once (static)
 
 # **Self Service Update**
 * scoped to smart group based on application title and version
 * runs `app_quitter.py` just in case user has the app open when they execute a policy
 * execution frequency ongoing
 * no recon
+* manually build this policy once (static)
