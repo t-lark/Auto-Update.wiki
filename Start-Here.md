@@ -10,6 +10,12 @@ These concepts are old, and were common years ago before the days of Jamf Nation
 
 Thanks to all the people who have contributed their ideas to the community, all of you helped inspire this.
 
+## Requirements
+
+* AutoPKG or AutoPKGr ( [AutoPKG Repo](https://github.com/autopkg/autopkg) )
+* JSS Importer ( [JSS Importer Repo](https://github.com/jssimporter/JSSImporter) )
+* Python environment on your local Macs.  Apple still ships 2.7, but that will eventually go away
+
 ## Before we begin
 
 I think a few important things need to be clarified before anyone dives into this.  I want to be clear what this project is, and what it is not.  
